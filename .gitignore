@@ -1,6 +1,23 @@
+# Dependencies & Build Outputs
 node_modules/
 dist/
-.DS_Store
+*.tsbuildinfo
+
+# Environment Variables & Secrets / API Keys
 .env
 .env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*secret*
+*credentials*
+service-account*.json
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
 *.log
+.vscode/
+.idea/
